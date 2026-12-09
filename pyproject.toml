@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "centigraph"
+version = "0.1.0"
+description = "CentiGraph: cell-centric multi-view DINO graph Transformer for spatial proteomics"
+requires-python = ">=3.11"
+# versions of the training env; triton runs the fused SimCLR augmentation (aug_triton.py)
+dependencies = ["torch==2.11.0", "torchvision==0.26.0", "triton==3.6.0", "numpy==2.4.6", "scipy==1.17.1",
+                "pandas==2.3.3", "pyarrow==26.0.1", "zarr==3.1.6", "h5py==3.16.0", "tifffile==2026.3.3",
+                "scikit-image==0.26.0", "cellpose==4.2.1.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,24 @@
+# Pretraining corpus. KRONOS Table S1 rows r01-r09 (ImmunoAtlas) are not included: immunoatlas.org was not
+# downloadable (sign-in only) in 2026-11. In their place are seven spora [data] fluorescence cohorts: train-split tissues only, native resolution or spora's 1.0 mpp copy when
+# there is no native image, Cellpose-SAM segmentation as for the other rows. Excluded: schurch2020coordinated (= the CRC
+# evaluation set), hubmap2019human (overlaps the UF CODEX rows), IMC cohorts. Rows r10-r20 are as in v2. For spora
+# rows the last two columns hold the train tissue count and 0, because Table S1 gives no cell count for them.
+#row	seg_glob	table_s1_samples	table_s1_cells
+r10_niaid_celldive_ln	niaid_celldive_ln/*	56	86405012
+r11_niaid_ibex_jejunum	niaid_ibex_jejunum/*	1	14259
+r12_niaid_ibex_kidney	niaid_ibex_kidney/*	1	39165
+r13_niaid_ibex_liver	niaid_ibex_liver/*	1	23798
+r14_niaid_ibex_ln3	TBD:niaid_ibex_ln3/*	3	328122
+r15_niaid_ibex_ln7	niaid_ibex_ln7/*	7	1399129
+r16_niaid_ibex_skin	niaid_ibex_skin/*	1	3048
+r17_niaid_ibex_spleen	niaid_ibex_spleen/*	1	100664
+r18_niaid_mxif_ln	niaid_mxif_ln/*	28	48394790
+r19_uf_codex_spleen	uf_codex_spleen/*	23	4159929
+r20_uf_codex_thymus	uf_codex_thymus/*	12	1720616
+r21_spora_ruf2023tumor	spora_ruf2023tumor/*	13	0
+r22_spora_lin2023multiplexed	spora_lin2023multiplexed/*	9	0
+r23_spora_hoefflin2026spatial	spora_hoefflin2026spatial/*	24	0
+r24_spora_hickey2023organization	spora_hickey2023organization/*	48	0
+r25_spora_haist2026lymph	spora_haist2026lymph/*	303	0
+r26_spora_monkman2024spatial	spora_monkman2024spatial/*	33	0
+r27_spora_lin2023high	spora_lin2023high/*	33	0

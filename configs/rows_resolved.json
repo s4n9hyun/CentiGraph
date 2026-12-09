@@ -1,0 +1,18 @@
+{
+ "r14_niaid_ibex_ln3": {
+  "chosen": [
+   "nLN1__IBEX_nLN1.ims",
+   "nLN2__IBEX_nLN2.ims",
+   "zenodo__Human_Lymph_Node_Manual_IBEX.ims"
+  ],
+  "cells": 342584,
+  "table_s1_cells": 328122,
+  "candidates": {
+   "nLN1__IBEX_nLN1.ims": 85809,
+   "nLN2__IBEX_nLN2.ims": 167777,
+   "rLN1__IBEX_rLN1.ims": 209687,
+   "zenodo__Human_Lymph_Node_Automated_IBEX.ims": 99490,
+   "zenodo__Human_Lymph_Node_Manual_IBEX.ims": 88998
+  }
+ }
+}
