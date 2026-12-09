@@ -28,6 +28,15 @@ Triton compiles the fused SimCLR augmentation kernel at run time and needs a C c
 `CENTIGRAPH_ROOT` is the working folder for data and results (default: the folder above the repository):
 `data/raw`, `data/seg`, `data/corpus`, `data/eval_prepared`, `results/`.
 
+## Pretrained weights
+
+https://huggingface.co/s4n9hyunlee/CentiGraph: `centigraph_e250.pt` (graph model), `image_encoder.pt` (SimCLR image
+encoder), `config.json`, `vocab.tsv`.
+
+```bash
+hf download s4n9hyunlee/CentiGraph --local-dir weights
+```
+
 ## Inference
 
 ```bash
